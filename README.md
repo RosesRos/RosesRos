@@ -1,6 +1,6 @@
 # :man_technologist: **Hi there** 👋
 
-Hello! **I'm web developer & Systems Architect**, FullStack Developer. I am enthusiastic about programming languages ​​and obsessed with the quality of the code.
+Hello! **I'm web developer & Systems Architect**, FullStack Developer Languages: JS/PHP/Python. I am enthusiastic about programming languages ​​and obsessed with the quality of the code.
 
 ## **WELCOME TO MY PROFILE PAGE**
 
