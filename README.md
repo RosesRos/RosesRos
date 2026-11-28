@@ -35,6 +35,10 @@ Hello! **I'm web developer & Systems Architect**, FullStack Developer Languages:
 ![MongoDB](https://img.shields.io/badge/-MongoDB-0E2447?style=for-the-badge&logo=MongoDB&logocolor=6E8177)&nbsp;
 ![Bash](https://img.shields.io/badge/-Bash-0E2447?style=for-the-badge&logo=gnu-bash&logocolor=6E8177)&nbsp;
 ![Python](https://img.shields.io/badge/-Python-0E2447?style=for-the-badge&logo=python&logocolor=6E8177)&nbsp;
+![Nginx](https://img.shields.io/badge/-Nginx-0E2447?style=for-the-badge&logo=nginx&logoColor=009639)&nbsp;
+![Docker](https://img.shields.io/badge/-Docker-0E2447?style=for-the-badge&logo=docker&logoColor=2496ED)&nbsp;
+![Django](https://img.shields.io/badge/-Django-0E2447?style=for-the-badge&logo=django&logoColor=092E20)&nbsp;
+![MongoDB](https://img.shields.io/badge/-MongoDB-0E2447?style=for-the-badge&logo=mongodb&logoColor=47A248)&nbsp;
 
 
 ### **🤝🏻 &nbsp;Connect with Me**
