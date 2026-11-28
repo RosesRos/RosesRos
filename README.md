@@ -34,7 +34,7 @@ Hello! **I'm web developer & Systems Architect**, FullStack Developer Languages:
 ![Apache2](https://img.shields.io/badge/-Apache2-0E2447?style=for-the-badge&logo=Apache&logocolor=6E8177)&nbsp;
 ![MongoDB](https://img.shields.io/badge/-MongoDB-0E2447?style=for-the-badge&logo=MongoDB&logocolor=6E8177)&nbsp;
 ![Bash](https://img.shields.io/badge/-Bash-0E2447?style=for-the-badge&logo=gnu-bash&logocolor=6E8177)&nbsp;
-
+![Python](https://img.shields.io/badge/-Python-0E2447?style=for-the-badge&logo=python&logocolor=6E8177)&nbsp;
 
 
 ### **🤝🏻 &nbsp;Connect with Me**
